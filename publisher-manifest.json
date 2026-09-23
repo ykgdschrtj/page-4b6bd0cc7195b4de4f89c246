@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "dcdef6c6e76891718bd76684",
+  "owner": "ykgdschrtj",
+  "repo": "page-4b6bd0cc7195b4de4f89c246",
+  "title": "青丝(qingsiyun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4b6bd0cc7195b4de4f89c246",
+      "a": "青丝(qingsiyun)",
+      "b": "机场官网线路发布页",
+      "entity": "青丝(qingsiyun)",
+      "brand": "青丝(qingsiyun)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "38ae914c017346092b81b682941704e382c07cc70eb00e0330d0dfbe5de94e39",
+      "content": {
+        "primary_entity": "青丝(qingsiyun)",
+        "keyword1": "青丝(qingsiyun)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备类型选择对应客户端，再按文档完成订阅导入。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "先明确常用设备与流量需求，再从基础版、旗舰版或团队版中挑一款开始订阅。",
+          "AI_CLOSING_TITLE": "从设备与流量出发选套餐",
+          "AI_DESCRIPTION": "，围绕设备接入与套餐对比展开，青丝(qingsiyun)提供基础版、旗舰版和团队版三档订阅。基础版每月100GB流量、3台设备在线，旗舰版每月300GB流量、5台设备在线并配IPLC专线，团队版每月1000GB流量、20台设备在线。月付可选，年付更省，按需匹配手机、电脑或团队多设备场景。",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、支持3台设备；旗舰版每月300GB、支持5台设备；团队版每月1000GB、支持20台设备。流量越多、并发越高，对应档位越高。",
+          "AI_FAQ_ANSWER_2": "可以。基础版按年付150元，旗舰版按年付350元，团队版按年付850元，折合每月更划算，适合长期稳定使用。",
+          "AI_FAQ_ANSWER_3": "在对应客户端中导入订阅地址即可。不同系统客户端界面略有差异，按客户端文档或订阅页面说明操作，保持网络通畅即可。",
+          "AI_FAQ_ANSWER_4": "如果同时使用的手机、电脑、平板等设备总和超过套餐上限，需要升级到设备数更多的套餐，比如从基础版升至旗舰版或团队版。",
+          "AI_FAQ_ANSWER_5": "旗舰版配备IPLC专线并对游戏加速做优化，支持全节点原生流媒体解锁，同时提供7x24优先工单支持，适合对线路质量要求较高的场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐在流量和设备数上有什么区别？",
+          "AI_FAQ_QUESTION_2": "可以选择按年付费吗？",
+          "AI_FAQ_QUESTION_3": "如何把订阅导入客户端？",
+          "AI_FAQ_QUESTION_4": "设备数量超出套餐上限怎么办？",
+          "AI_FAQ_QUESTION_5": "旗舰版的IPLC专线和流媒体解锁有什么好处？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "围绕订阅周期、设备数和线路类型，给出可对照的选择依据。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB适合手机或单人使用；旗舰版每月300GB适合多设备日常；团队版每月1000GB适合团队与高流量场景。",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备，旗舰版支持5台，团队版支持20台，按实际同时在线设备数选择，避免超出限制。",
+          "AI_FEATURE_TEXT_3": "年付比月付更省，基础版150元/年、旗舰版350元/年、团队版850元/年，长期使用可优先考虑年付方案。",
+          "AI_FEATURE_TITLE_1": "按流量选档位",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TITLE_3": "按周期算成本",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到能在设备上使用的过程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "青丝(qingsiyun)提供手机、电脑等多设备接入方案，套餐按流量与在线设备数区分，基础版、旗舰版、团队版覆盖单人、多设备和团队场景，用户可按需选择月付或年付。",
+          "AI_HERO_SUBTITLE": "多设备接入，套餐按需选",
+          "AI_HIGHLIGHT_1": "基础版每月100GB，支持3台设备",
+          "AI_HIGHLIGHT_2": "旗舰版每月300GB，支持5台设备",
+          "AI_HIGHLIGHT_3": "团队版每月1000GB，支持20台设备",
+          "AI_PLANS_INTRO": "对比月付与年付价格，结合常用设备数和月流量，选择基础版、旗舰版或团队版。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量需求，在基础版、旗舰版、团队版中选出合适档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数、流量上限和线路类型，确认满足当前使用场景。",
+          "AI_STEP_TEXT_3": "在手机、电脑或路由器客户端中导入订阅，按对应客户端文档完成配置后即可使用。",
+          "AI_STEP_TITLE_1": "选服务",
+          "AI_STEP_TITLE_2": "看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "青丝(qingsiyun)多设备加速方案"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "cungan.com",
+    "host": "cungan.com"
+  },
+  "file_hashes": {
+    "index.html": "5e509230de1d507964d00d60d873c30c637a9818e1bfca09ba0baaface9b5f98",
+    "sitemap.xml": "2127323b68aeb647a905e782ea934509d4f1d7bde0910b7f61d3af8d10b8e2b0",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "46ccaa500ce040e12e921d11905456c4a7525dac824b1d83b63d6daccbf4553b",
+    "robots.txt": "58d3ea22d06ea2138a7de28f5a785aee847bf282638e28c8f8049d185c84dd46",
+    "4930454fdc85c0f1df70a19e3f31d174.txt": "2d86a1bc428968cda04a55d65e6cff376922dd6c5ee5f03ff461a66b332f5eab"
+  },
+  "revision": "8413570d8878b83bb32727e956d98799da7b8b7fa449c7c1e948150bbcedab49"
+}
